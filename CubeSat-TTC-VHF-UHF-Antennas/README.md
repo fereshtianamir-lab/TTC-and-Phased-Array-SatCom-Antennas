@@ -6,6 +6,12 @@
 
 ![VHF and UHF turnstiles on a 6U CubeSat with simulated radiation patterns, S11 and axial ratio](overview.png)
 
+*Optimized VHF and UHF turnstiles deployed around a 6U CubeSat, with their simulated radiation patterns, return loss and axial ratio.*
+
+## What TT&C antennas do
+
+TT&C (telemetry, tracking and command) is the link a satellite uses to stay in contact with its ground station. Telemetry goes down: battery, temperature, attitude and payload status. Commands go up: mode changes, software updates and payload scheduling. Ranging and Doppler measurements on the same link let the ground track the orbit. The link has to work in any attitude: right after deployment, while the satellite is still tumbling, or in safe mode. TT&C antennas are therefore low-gain, nearly omnidirectional antennas, and on small satellites they usually work at VHF and UHF. Circular polarization, as in the turnstile layout here, removes the polarization-mismatch and Faraday-rotation losses of a linear link through the ionosphere.
+
 **Application:** TT&C antennas for a 6U CubeSat, covering the VHF (137–138 MHz) and UHF (400–402 MHz) bands. Three antenna layouts were simulated in ANSYS HFSS with the full CubeSat body included: single monopoles, monopole pairs (linear polarization) and VHF + UHF turnstiles (circular polarization).
 
 ## Common specifications

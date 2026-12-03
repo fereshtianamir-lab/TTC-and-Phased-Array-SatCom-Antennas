@@ -16,12 +16,15 @@ Both arrays use the same element: a probe-fed stacked patch with two truncated c
 
 ## Gallery
 
-<table>
-<tr>
-<td align="center" width="50%"><a href="Ka-Band-CP-Array-16x16/"><img src="Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="380" alt="Ka-band CP phased array 16×16, HFSS model"></a><br><sub>Ka-band CP phased array (16×16), more images in <a href="Ka-Band-CP-Array-16x16/">the folder</a></sub></td>
-<td align="center" width="50%"><a href="CubeSat-TTC-VHF-UHF-Antennas/"><img src="CubeSat-TTC-VHF-UHF-Antennas/overview.png" width="380" alt="CubeSat TT&C antennas, VHF/UHF"></a><br><sub>CubeSat TT&C antennas (VHF/UHF), more images in <a href="CubeSat-TTC-VHF-UHF-Antennas/">the folder</a></sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="Ka-Band-CP-Array-16x16/"><img src="Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="560" alt="Ka-band CP phased array 16×16, HFSS model"></a><br>
+<sub>Ka-band CP phased array (16×16), more images in <a href="Ka-Band-CP-Array-16x16/">the folder</a></sub>
+</p>
+
+<p align="center">
+<a href="CubeSat-TTC-VHF-UHF-Antennas/"><img src="CubeSat-TTC-VHF-UHF-Antennas/overview.png" width="560" alt="CubeSat TT&C antennas, VHF/UHF"></a><br>
+<sub>CubeSat TT&C antennas (VHF/UHF), more images in <a href="CubeSat-TTC-VHF-UHF-Antennas/">the folder</a></sub>
+</p>
 
 ## Download and simulate
 

@@ -2,8 +2,6 @@
 
 Satellite-communication antennas simulated in ANSYS HFSS: Ka-band circularly polarized phased arrays for satcom user terminals, and VHF/UHF TT&C (telemetry, tracking and command) antennas for a 6U CubeSat.
 
-<p align="center"><img src="Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="420" alt="16x16 Ka-band phased array, HFSS model"></p>
-
 ## Models
 
 | Model | Elements | Aperture | Frequency | Highlights |

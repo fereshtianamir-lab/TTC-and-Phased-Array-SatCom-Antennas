@@ -20,7 +20,7 @@ Both arrays use the same element: a probe-fed stacked patch with two truncated c
 </p>
 
 <p align="center">
-<a href="CubeSat-TTC-VHF-UHF-Antennas/"><img src="CubeSat-TTC-VHF-UHF-Antennas/overview.png" width="560" alt="CubeSat TT&C antennas, VHF/UHF"></a><br>
+<a href="CubeSat-TTC-VHF-UHF-Antennas/"><img src="CubeSat-TTC-VHF-UHF-Antennas/turnstile_optimized_geometry.png" width="560" alt="Optimized VHF and UHF turnstile antennas on a 6U CubeSat, HFSS model"></a><br>
 <sub>CubeSat TT&C antennas (VHF/UHF), more images in <a href="CubeSat-TTC-VHF-UHF-Antennas/">the folder</a></sub>
 </p>
 
